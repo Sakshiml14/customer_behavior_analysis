@@ -114,7 +114,7 @@ Power BI Desktop
 Installation
 
 Clone the repository:
-git clone https://github.com/sakshiml/customer_behavior_analysis.git
+git clone https://github.com/Sakshiml14/customer_behavior_analysis.git
 
 Navigate to the project directory:
 
